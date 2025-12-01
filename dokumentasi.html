@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SAS Kolaborasi</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous">
+        </script>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Kalam:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg custom-nav sticky-top">
+        <div class="container">
+
+            <a class="navbar-brand nav-title" href="index.html">
+                Generasi Westernisasi
+                <img src="assets/trello.svg">
+                <img src="assets/save.svg">
+                <img src="assets/layers.svg">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="navbar-nav">
+                    <a class="nav-link" href="index.html">Home</a>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#article" role="button" data-bs-toggle="dropdown">
+                            Artikel
+                        </a>
+                        <ul class="dropdown-menu custom-dropdown">
+                            <li><a class="dropdown-item" href="artikel.html">Artikel</a></li>
+                            <li><a class="dropdown-item" href="peristiwa.html">Peristiwa Sejarah</a></li>
+                        </ul>
+                    </li>
+
+                    <a class="nav-link" href="pkwu.html">PKWU</a>
+                    <a class="nav-link" href="dokumentasi.html">Dokumentasi</a>
+                    <a class="nav-link" href="credits.html">Credit</a>
+
+                </div>
+
+                <img src="assets/serviam.png" class="serviam-logo ms-auto" alt="#">
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO PAGE -->
+    <section id="hero" class="hero-section">
+        <img src="assets/dokumentasi.png" alt="#" class="hero-img">
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+
+            <h2 class="text-center mb-4">Dokumentasi</h2>
+
+            <div class="row g-4">
+
+                <!-- FOTO 1 -->
+                <div class="col-md-6" data-aos="fade-down-right">
+                    <div class="doc-card shadow-doc">
+                        <img src="assets/dokumentasi1.png" class="doc-img" alt="">
+                    </div>
+                </div>
+
+                <!-- FOTO 2 -->
+                <div class="col-md-6" data-aos="fade-down-left">
+                    <div class="doc-card shadow-doc">
+                        <img src="assets/dokumentasi2.png" class="doc-img" alt="">
+                    </div>
+                </div>
+
+                <!-- FOTO 3 -->
+                <div class="col-md-6" data-aos="fade-up-right">
+                    <div class="doc-card shadow-doc">
+                        <img src="assets/dokumentasi3.png" class="doc-img" alt="">
+                    </div>
+                </div>
+
+                <!-- FOTO 4 -->
+                <div class="col-md-6" data-aos="fade-up-left">
+                    <div class="doc-card shadow-doc">
+                        <img src="assets/dokumantasi4.png" class="doc-img" alt="">
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="custom-footer mt-5">
+        <div class="container d-flex justify-content-between align-items-center flex-wrap">
+
+            <!-- TEKS RENSTRA -->
+            <p class="footer-text mb-0">
+                "Menjadi Pemimpin yang Peduli, Kreatif, dan Berwawasan Global"
+            </p>
+
+            <!-- LOGO SERVIAM -->
+            <img src="assets/serviam.png" class="footer-serviam" alt="Serviam Logo">
+
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            easing: 'ease-out-cubic'
+        });
+    </script>
+</body>
+
+</html>
